@@ -1,0 +1,13 @@
+# Fichiers de travail locaux de Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Fichiers d'état
+*.tfstate.*
+
+# Fichiers de variables sensibles
+terraform.tfvars
+*.tfvars.json
+
+# Variables d'environnement locales
+.env
